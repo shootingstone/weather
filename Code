@@ -1,0 +1,7 @@
+Set-Location 'C:\Users\Zoro\CopilotProjects\weather-app-2gsy'
+git init
+git add index.html
+git commit -m "Add weather app"
+git branch -M main
+git remote add origin https://github.com/YOUR-USERNAME/REPO-NAME.git
+git push -u origin main
